@@ -1,0 +1,88 @@
+defaults:
+  target_n: 10000
+  per_page: 200
+  field_set: light        # light | full
+  authorships_mode: count # count | first | full
+  sample_mode: sequential # sequential | random
+  sample_seed: "42"
+  oversample_factor: 3.0
+  export_parquet: false
+  retry_max: 5
+  backoff_base: 1.0
+  backoff_max: 30.0
+  sleep_min: 0.2
+  sleep_max: 0.5
+
+tasks:
+  - label: med_clinical_internal_medicine
+    filter: from_publication_date:2010-01-01
+    topic_search: Internal Medicine
+    target_n: 10000
+  - label: med_clinical_surgery
+    filter: from_publication_date:2010-01-01
+    topic_search: Surgery
+    target_n: 10000
+  - label: med_clinical_cardiology
+    filter: from_publication_date:2010-01-01
+    topic_search: Cardiology
+    target_n: 10000
+  - label: med_clinical_neurology
+    filter: from_publication_date:2010-01-01
+    topic_search: Neurology
+    target_n: 10000
+  - label: med_basic_immunology
+    filter: from_publication_date:2010-01-01
+    topic_search: Immunology
+    target_n: 10000
+  - label: med_basic_pharmacology
+    filter: from_publication_date:2010-01-01
+    topic_search: Pharmacology
+    target_n: 10000
+  - label: med_public_health
+    filter: from_publication_date:2010-01-01
+    topic_search: Public Health
+    target_n: 10000
+  - label: med_health_informatics
+    filter: from_publication_date:2010-01-01
+    topic_search: Health Informatics
+    target_n: 10000
+  - label: cs_systems_architecture
+    filter: from_publication_date:2010-01-01
+    topic_search: Computer Architecture
+    target_n: 10000
+  - label: cs_systems_operating_systems
+    filter: from_publication_date:2010-01-01
+    topic_search: Operating Systems
+    target_n: 10000
+  - label: cs_systems_networks
+    filter: from_publication_date:2010-01-01
+    topic_search: Computer Networks
+    target_n: 10000
+  - label: cs_systems_databases
+    filter: from_publication_date:2010-01-01
+    topic_search: Databases
+    target_n: 10000
+  - label: cs_theory_algorithms
+    filter: from_publication_date:2010-01-01
+    topic_search: Algorithms
+    target_n: 10000
+  - label: cs_ai_machine_learning
+    filter: from_publication_date:2010-01-01
+    topic_search: Machine Learning
+    target_n: 10000
+  - label: cs_ai_nlp
+    filter: from_publication_date:2010-01-01
+    topic_search: Natural Language Processing
+    target_n: 10000
+  - label: cs_ai_computer_vision
+    filter: from_publication_date:2010-01-01
+    topic_search: Computer Vision
+    target_n: 10000
+  - label: cs_cross_bioinformatics
+    filter: from_publication_date:2010-01-01
+    topic_search: Bioinformatics
+    target_n: 10000
+  - label: cs_cross_hci
+    filter: from_publication_date:2010-01-01
+    topic_search: Human-Computer Interaction
+    target_n: 10000

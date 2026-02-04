@@ -1,0 +1,9 @@
+numpy
+matplotlib
+scikit-learn
+scipy
+google-genai
+tqdm
+umap-learn
+langdetect
+plotly
